@@ -84,7 +84,7 @@ onBeforeUnmount(() => document.removeEventListener('keydown', closeOnEscape));
       >
         <button
           ref="closeButton"
-          class="modal__close"
+          class="modal-close"
           type="button"
           aria-label="Закрыть"
           @click="emit('update:modelValue', false)"

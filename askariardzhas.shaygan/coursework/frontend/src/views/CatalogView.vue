@@ -39,7 +39,7 @@ const {
             ['price-desc', 'Подороже'],
           ]"
           :key="option[0]"
-          class="sort-tabs__button"
+          class="sort-tabs-button"
           :class="{'is-active': sortMode === option[0]}"
           type="button"
           @click="
@@ -73,7 +73,7 @@ const {
           <button
             v-for="button in pageButtons"
             :key="button"
-            class="pagination__button"
+            class="pagination-button"
             :class="{'is-active': button === page}"
             :aria-current="button === page ? 'page' : undefined"
             type="button"
@@ -82,7 +82,7 @@ const {
             {{ button }}
           </button>
           <button
-            class="pagination__button"
+            class="pagination-button"
             type="button"
             :disabled="page === pageCount"
             aria-label="Следующая страница"
@@ -127,7 +127,7 @@ const {
           >
         </fieldset>
 
-        <div class="filter-panel__actions">
+        <div class="filter-panel-actions">
           <button
             class="button button--blue"
             type="button"

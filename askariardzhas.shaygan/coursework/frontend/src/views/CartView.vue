@@ -206,7 +206,7 @@ onMounted(async () => {
 
     <template v-else-if="activeTab === 'orders'">
       <div v-if="orders.length" class="orders-table">
-        <div v-for="order in orders" :key="order.id" class="orders-table__row">
+        <div v-for="order in orders" :key="order.id" class="orders-table-row">
           <span>№ {{ order.id }} от {{ formatDate(order.createdAt) }}</span>
           <span
             >{{ order.itemCount }} {{ quantityLabel(order.itemCount) }}</span
@@ -219,7 +219,7 @@ onMounted(async () => {
 
     <template v-else>
       <div v-if="cartProducts.length" class="cart-list">
-        <div class="cart-list__toolbar">
+        <div class="cart-list-toolbar">
           <label class="check-field"
             ><input
               type="checkbox"
@@ -250,7 +250,7 @@ onMounted(async () => {
             aria-label="Выбрать товар"
           />
           <img :src="item.product.imagePath" :alt="item.product.name" />
-          <span class="cart-item__name">{{ item.product.name }}</span>
+          <span class="cart-item-name">{{ item.product.name }}</span>
           <QuantityControl
             :value="item.quantity"
             @decrement="cart.decrement(item.productId)"
@@ -268,7 +268,7 @@ onMounted(async () => {
           </button>
         </div>
 
-        <div class="cart-list__total">
+        <div class="cart-list-total">
           {{ totalCount }} {{ quantityLabel(totalCount) }} на
           {{ formatPrice(totalPrice) }}
         </div>
@@ -276,7 +276,7 @@ onMounted(async () => {
 
       <div v-else class="empty-cart">
         <img
-          class="empty-cart__icon"
+          class="empty-cart-icon"
           src="/assets/images/icons/empty-cart.svg"
           alt=""
         />
@@ -296,7 +296,7 @@ onMounted(async () => {
       <section v-if="cartProducts.length" class="checkout-section">
         <h2>Оформление заказа</h2>
         <form class="checkout-card" novalidate @submit.prevent="submitOrder">
-          <div class="checkout-card__fields">
+          <div class="checkout-card-fields">
             <label
               class="form-field"
               :class="{'form-field--error': errors.phone}"
@@ -334,7 +334,7 @@ onMounted(async () => {
           </fieldset>
           <label
             v-if="form.deliveryType === 'delivery'"
-            class="form-field checkout-card__address"
+            class="form-field checkout-card-address"
             :class="{'form-field--error': errors.address}"
             >Адрес доставки<input
               v-model="form.address"
@@ -342,7 +342,7 @@ onMounted(async () => {
               placeholder="Введите адрес"
             /><small v-if="errors.address">{{ errors.address }}</small></label
           >
-          <label class="form-field checkout-card__select"
+          <label class="form-field checkout-card-select"
             >Способ оплаты<select
               v-model="form.paymentMethod"
               name="paymentMethod"
@@ -370,7 +370,7 @@ onMounted(async () => {
     <BaseModal v-model="deleteModalOpen" title="Подтверждение удаления" narrow>
       <div class="confirm-modal confirm-modal--delete">
         <h2>{{ deleteConfirmationText }}</h2>
-        <div class="confirm-modal__actions">
+        <div class="confirm-modal-actions">
           <button
             class="button button--link"
             type="button"
@@ -390,7 +390,7 @@ onMounted(async () => {
     <BaseModal v-model="successModalOpen" title="Заказ оформлен" narrow>
       <div class="success-modal">
         <img
-          class="success-modal__icon"
+          class="success-modal-icon"
           src="/assets/images/icons/smiley.svg"
           alt=""
         />

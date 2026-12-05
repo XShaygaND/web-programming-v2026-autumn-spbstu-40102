@@ -38,12 +38,15 @@ export const useCatalog = () => {
     });
 
     return [...result].sort((first, second) => {
-      if (sortMode.value === 'popular')
+      if (sortMode.value === 'popular') {
         return second.popularity - first.popularity;
-      if (sortMode.value === 'price-asc')
+      }
+      if (sortMode.value === 'price-asc') {
         return first.priceKopecks - second.priceKopecks;
-      if (sortMode.value === 'price-desc')
+      }
+      if (sortMode.value === 'price-desc') {
         return second.priceKopecks - first.priceKopecks;
+      }
       return Number(second.isNew) - Number(first.isNew) || second.id - first.id;
     });
   });
@@ -58,8 +61,9 @@ export const useCatalog = () => {
     ),
   );
   const pageButtons = computed(() => {
-    if (pageCount.value <= 3)
+    if (pageCount.value <= 3) {
       return Array.from({length: pageCount.value}, (_, index) => index + 1);
+    }
     return [1, 2, 3, '…', pageCount.value];
   });
 
@@ -96,11 +100,15 @@ export const useCatalog = () => {
   };
 
   const selectPage = (value) => {
-    if (value !== '…') page.value = value;
+    if (value !== '…') {
+      page.value = value;
+    }
   };
 
   watch(pageCount, (value) => {
-    if (page.value > value) page.value = value;
+    if (page.value > value) {
+      page.value = value;
+    }
   });
 
   onMounted(async () => {

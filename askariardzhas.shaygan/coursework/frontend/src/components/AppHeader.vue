@@ -16,20 +16,20 @@ const handleLogout = async () => {
 
 <template>
   <header class="site-header">
-    <div class="site-container site-header__inner">
+    <div class="site-container site-header-inner">
       <RouterLink class="brand" to="/" aria-label="Gadget Hub — главная">
-        <span class="brand__accent">Gadget</span> Hub
+        <span class="brand-accent">Gadget</span> Hub
       </RouterLink>
 
       <nav class="main-nav" aria-label="Основная навигация">
-        <RouterLink class="main-nav__link" to="/catalog">
+        <RouterLink class="main-nav-link" to="/catalog">
           <img src="/assets/images/icons/catalog.svg" alt="" />
           Каталог
         </RouterLink>
 
         <RouterLink
           v-if="auth.isAuthenticated.value"
-          class="main-nav__link"
+          class="main-nav-link"
           to="/cart"
         >
           <img src="/assets/images/icons/card.svg" alt="" />
@@ -41,7 +41,7 @@ const handleLogout = async () => {
 
         <button
           v-if="auth.isAuthenticated.value"
-          class="main-nav__link main-nav__button"
+          class="main-nav-link main-nav-button"
           type="button"
           @click="handleLogout"
         >
@@ -49,7 +49,7 @@ const handleLogout = async () => {
           Выйти
         </button>
 
-        <RouterLink v-else class="main-nav__link" to="/login">
+        <RouterLink v-else class="main-nav-link" to="/login">
           <img src="/assets/images/icons/profile.svg" alt="" />
           Войти
         </RouterLink>

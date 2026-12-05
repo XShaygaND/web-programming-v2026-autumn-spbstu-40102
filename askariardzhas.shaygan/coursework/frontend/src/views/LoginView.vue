@@ -45,7 +45,7 @@ const submit = async () => {
 
 <template>
   <section class="login-page">
-    <h1 class="login-page__title">Добро пожаловать!</h1>
+    <h1 class="login-page-title">Добро пожаловать!</h1>
     <form class="login-card" novalidate @submit.prevent="submit">
       <label class="form-field" :class="{'form-field--error': errors.username}">
         Логин

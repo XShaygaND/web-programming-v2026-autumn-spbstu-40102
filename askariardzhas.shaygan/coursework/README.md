@@ -62,14 +62,15 @@ npm install
 npm run dev
 ```
 
-Откройте URL из терминала (часто `http://localhost:5173` или `http://localhost:3000`).
+Откройте URL из терминала (часто `http://localhost:5173` или
+`http://localhost:3000`).
 
 Frontend обращается к API на `http://localhost:8000`.  
 В настройках Django в `CORS_ALLOWED_ORIGINS` должен быть origin фронтенда.
 
 ## Запуск
 
-1. Запустить PostgreSQL  
-2. `python manage.py runserver 8000`  
-3. `npm run dev` в `frontend`  
-4. Открыть сайт в браузере  
+1. Запустить PostgreSQL
+2. `python manage.py runserver 8000`
+3. `npm run dev` в `frontend`
+4. Открыть сайт в браузере

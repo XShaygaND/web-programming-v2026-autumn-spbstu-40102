@@ -1,15 +1,15 @@
 <template>
   <footer class="site-footer">
-    <div class="site-container site-footer__inner">
+    <div class="site-container site-footer-inner">
       <div>
-        <RouterLink class="site-footer__brand" to="/">Gadget Hub</RouterLink>
-        <p class="site-footer__caption">Магазин надёжных гаджетов</p>
-        <p class="site-footer__copyright">
+        <RouterLink class="site-footer-brand" to="/">Gadget Hub</RouterLink>
+        <p class="site-footer-caption">Магазин надёжных гаджетов</p>
+        <p class="site-footer-copyright">
           © 2026 ООО «Гаджет Хаб». Все права защищены
         </p>
       </div>
 
-      <a class="site-footer__phone" href="tel:89361652577">
+      <a class="site-footer-phone" href="tel:89361652577">
         <img src="/assets/images/icons/mobile.svg" alt="" />
         <span>8 (936) 165-25-75</span>
       </a>

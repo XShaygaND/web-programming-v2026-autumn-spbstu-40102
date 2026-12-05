@@ -29,9 +29,9 @@ const move = (direction) => {
 
 <template>
   <section class="home-carousel site-container">
-    <div class="home-carousel__intro">
+    <div class="home-carousel-intro">
       <img
-        class="home-carousel__icon"
+        class="home-carousel-icon"
         :src="
           title === 'Хиты продаж'
             ? '/assets/images/icons/hits-icon.svg'
@@ -60,7 +60,7 @@ const move = (direction) => {
         </button>
       </div>
     </div>
-    <div class="home-carousel__products">
+    <div class="home-carousel-products">
       <ProductCard
         v-for="product in visibleProducts"
         :key="product.id"

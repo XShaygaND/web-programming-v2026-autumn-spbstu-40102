@@ -31,7 +31,7 @@ onMounted(async () => {
   <div class="home-page">
     <section class="hero-banner">
       <img
-        class="hero-banner__image"
+        class="hero-banner-image"
         src="/assets/hero-home.png"
         alt="Супер распродажа Gadget Hub"
       />
@@ -82,21 +82,21 @@ onMounted(async () => {
         <div class="contacts-grid">
           <span
             ><img
-              class="contacts-grid__icon"
+              class="contacts-grid-icon"
               src="/assets/images/icons/phone-icon.svg"
               alt=""
             />8 (936) 165-25-77</span
           >
           <a href="mailto:gadget@hub.ru"
             ><img
-              class="contacts-grid__icon"
+              class="contacts-grid-icon"
               src="/assets/images/icons/mail-icon.svg"
               alt=""
             />gadget@hub.ru</a
           >
           <span
             ><img
-              class="contacts-grid__icon"
+              class="contacts-grid-icon"
               src="/assets/images/icons/location-icon.svg"
               alt=""
             />Санкт-Петербург, Гражданский проспект, дом 30</span

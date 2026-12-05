@@ -28,21 +28,21 @@ const quantity = (id) =>
   >
     <div v-if="product" class="product-modal">
       <img
-        class="product-modal__image"
+        class="product-modal-image"
         :src="product.imagePath"
         :alt="product.name"
       />
-      <div class="product-modal__body">
-        <div class="product-card__labels product-modal__labels">
+      <div class="product-modal-body">
+        <div class="product-card-labels product-modal-labels">
           <span v-if="product.isNew" class="label label--green">Новинка</span>
           <span v-if="product.isHit" class="label label--pink">Хит</span>
         </div>
         <h2>{{ product.name }}</h2>
-        <p class="product-card__rating">
+        <p class="product-card-rating">
           <img src="/assets/images/icons/star-icon.svg" alt="" />
           {{ product.rating }}
         </p>
-        <p class="product-modal__description">{{ product.description }}</p>
+        <p class="product-modal-description">{{ product.description }}</p>
         <h3>Характеристики</h3>
         <dl class="specifications">
           <template v-for="(value, key) in product.specifications" :key="key">
@@ -50,10 +50,10 @@ const quantity = (id) =>
             <dd>{{ value }}</dd>
           </template>
         </dl>
-        <strong class="product-modal__price">{{
+        <strong class="product-modal-price">{{
           formatPrice(product.priceKopecks)
         }}</strong>
-        <div class="product-modal__actions">
+        <div class="product-modal-actions">
           <template v-if="auth.isAuthenticated.value">
             <QuantityControl
               v-if="quantity(product.id)"
@@ -63,7 +63,7 @@ const quantity = (id) =>
             />
             <button
               v-else
-              class="button button--blue product-modal__cart-button"
+              class="button button--blue product-modal-cart-button"
               type="button"
               @click="cart.add(product.id)"
             >
@@ -72,7 +72,7 @@ const quantity = (id) =>
             </button>
             <RouterLink
               v-if="quantity(product.id)"
-              class="button button--blue product-modal__cart-link"
+              class="button button--blue product-modal-cart-link"
               to="/cart"
             >
               <img src="/assets/images/icons/cart-icon.svg" alt="" />
@@ -81,7 +81,7 @@ const quantity = (id) =>
           </template>
           <RouterLink
             v-else
-            class="button button--blue product-modal__cart-button"
+            class="button button--blue product-modal-cart-button"
             :to="{path: '/login', query: {redirect: route.fullPath}}"
           >
             Войти, чтобы добавить в корзину

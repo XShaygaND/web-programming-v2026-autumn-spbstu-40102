@@ -32,17 +32,17 @@ const updateMax = (event) => {
 
 <template>
   <div class="price-range">
-    <div class="price-range__labels">
+    <div class="price-range-labels">
       <span>От {{ formatPrice(modelMin) }}</span>
       <span>До {{ formatPrice(modelMax) }}</span>
     </div>
-    <div class="price-range__track">
+    <div class="price-range-track">
       <span
-        class="price-range__active"
+        class="price-range-active"
         :style="{left: `${leftPercent}%`, right: `${100 - rightPercent}%`}"
       />
       <input
-        class="price-range__input price-range__input--min"
+        class="price-range-input price-range-input--min"
         type="range"
         :min="min"
         :max="max"
@@ -51,7 +51,7 @@ const updateMax = (event) => {
         @input="updateMin"
       />
       <input
-        class="price-range__input price-range__input--max"
+        class="price-range-input price-range-input--max"
         type="range"
         :min="min"
         :max="max"
