@@ -38,7 +38,7 @@ onMounted(async () => {
     </section>
 
     <p v-if="loading" class="status-message">Загрузка товаров…</p>
-    <p v-else-if="error" class="status-message status-message--error">
+    <p v-else-if="error" class="status-message status-message-error">
       {{ error }}
     </p>
 

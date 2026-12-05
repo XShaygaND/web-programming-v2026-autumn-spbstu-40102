@@ -34,8 +34,8 @@ const quantity = (id) =>
       />
       <div class="product-modal-body">
         <div class="product-card-labels product-modal-labels">
-          <span v-if="product.isNew" class="label label--green">Новинка</span>
-          <span v-if="product.isHit" class="label label--pink">Хит</span>
+          <span v-if="product.isNew" class="label label-green">Новинка</span>
+          <span v-if="product.isHit" class="label label-pink">Хит</span>
         </div>
         <h2>{{ product.name }}</h2>
         <p class="product-card-rating">
@@ -63,7 +63,7 @@ const quantity = (id) =>
             />
             <button
               v-else
-              class="button button--blue product-modal-cart-button"
+              class="button button-blue product-modal-cart-button"
               type="button"
               @click="cart.add(product.id)"
             >
@@ -72,7 +72,7 @@ const quantity = (id) =>
             </button>
             <RouterLink
               v-if="quantity(product.id)"
-              class="button button--blue product-modal-cart-link"
+              class="button button-blue product-modal-cart-link"
               to="/cart"
             >
               <img src="/assets/images/icons/cart-icon.svg" alt="" />
@@ -81,7 +81,7 @@ const quantity = (id) =>
           </template>
           <RouterLink
             v-else
-            class="button button--blue product-modal-cart-button"
+            class="button button-blue product-modal-cart-button"
             :to="{path: '/login', query: {redirect: route.fullPath}}"
           >
             Войти, чтобы добавить в корзину

@@ -39,7 +39,7 @@
 
 html,
 body,
-#app {
+.app {
   min-height: 100%;
   margin: 0;
 }
@@ -232,24 +232,24 @@ a {
   font-weight: 500;
 }
 
-.button--blue {
+.button-blue {
   color: #fff;
   background: var(--blue);
 }
 
-.button--blue:hover,
-.button--blue:focus-visible {
+.button-blue:hover,
+.button-blue:focus-visible {
   background: #0d4ed5;
 }
 
-.button--link {
+.button-link {
   min-height: auto;
   padding: 4px 8px;
   color: var(--blue);
   background: transparent;
 }
 
-.button--danger {
+.button-danger {
   color: var(--danger);
 }
 
@@ -260,6 +260,19 @@ button:focus-visible,
 a:focus-visible {
   outline: 3px solid rgb(17 94 251 / 0.25);
   outline-offset: 2px;
+}
+
+.carousel-arrow {
+  z-index: 2;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  color: var(--blue);
+  border: 0;
+  background: transparent;
+  font-size: 38px;
+  line-height: 20px;
+  transition: opacity 0.15s ease;
 }
 
 .carousel-arrow:focus-visible {
@@ -326,19 +339,6 @@ a:focus-visible {
   gap: 24px;
 }
 
-.carousel-arrow {
-  z-index: 2;
-  width: 28px;
-  height: 28px;
-  padding: 0;
-  color: var(--blue);
-  border: 0;
-  background: transparent;
-  font-size: 38px;
-  line-height: 20px;
-  transition: opacity 0.15s ease;
-}
-
 .carousel-arrow:hover {
   opacity: 0.65;
 }
@@ -367,7 +367,7 @@ a:focus-visible {
   object-fit: contain;
 }
 
-.product-card--compact .product-card-image {
+.product-card-compact .product-card-image {
   padding: 8px;
 }
 
@@ -389,11 +389,11 @@ a:focus-visible {
   line-height: 1;
 }
 
-.label--green {
+.label-green {
   background: var(--green);
 }
 
-.label--pink {
+.label-pink {
   background: var(--pink);
 }
 
@@ -552,7 +552,7 @@ a:focus-visible {
   text-align: center;
 }
 
-.status-message--error,
+.status-message-error,
 .form-error {
   color: var(--danger);
 }
@@ -636,15 +636,15 @@ a:focus-visible {
   color: #a1a5ae;
 }
 
+.form-field-error input,
+.form-field-error select {
+  border-color: var(--danger);
+}
+
 .form-field input:focus,
 .form-field select:focus {
   border-color: var(--blue);
   background: #fff;
-}
-
-.form-field--error input,
-.form-field--error select {
-  border-color: var(--danger);
 }
 
 .form-field small {
@@ -794,7 +794,7 @@ input[type='radio'] {
   background: var(--blue);
 }
 
-.price-range-input--max {
+.price-range-input-max {
   z-index: 3;
 }
 
@@ -853,7 +853,7 @@ input[type='radio'] {
   background: #fff;
 }
 
-.modal--narrow {
+.modal-narrow {
   width: 390px;
   padding: 38px;
 }
@@ -978,7 +978,7 @@ input[type='radio'] {
   font-size: 16px;
 }
 
-.tabs button.is-active {
+.tabs .is-active {
   color: var(--text);
   border-bottom-color: var(--blue);
   font-weight: 500;
@@ -1132,7 +1132,7 @@ input[type='radio'] {
   color: var(--muted);
 }
 
-.confirm-modal--delete {
+.confirm-modal-delete {
   text-align: left;
 }
 

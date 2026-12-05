@@ -24,7 +24,7 @@ const quantity = (id) =>
 <template>
   <article
     class="product-card"
-    :class="{'product-card--compact': compact}"
+    :class="{'product-card-compact': compact}"
     @click="emit('open', product)"
   >
     <div class="product-card-image-wrap">
@@ -34,8 +34,8 @@ const quantity = (id) =>
         :alt="product.name"
       />
       <div class="product-card-labels">
-        <span v-if="product.isNew" class="label label--green">Новинка</span>
-        <span v-if="product.isHit" class="label label--pink">Хит</span>
+        <span v-if="product.isNew" class="label label-green">Новинка</span>
+        <span v-if="product.isHit" class="label label-pink">Хит</span>
       </div>
     </div>
     <strong class="product-card-price">{{
@@ -56,7 +56,7 @@ const quantity = (id) =>
     <template v-if="!compact">
       <button
         v-if="!quantity(product.id)"
-        class="button button--blue product-card-cart"
+        class="button button-blue product-card-cart"
         type="button"
         @click.stop="cart.add(product.id)"
       >

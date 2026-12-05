@@ -53,7 +53,7 @@ const {
     </div>
 
     <p v-if="loading" class="status-message">Загрузка каталога…</p>
-    <p v-else-if="error" class="status-message status-message--error">
+    <p v-else-if="error" class="status-message status-message-error">
       {{ error }}
     </p>
 
@@ -129,14 +129,14 @@ const {
 
         <div class="filter-panel-actions">
           <button
-            class="button button--blue"
+            class="button button-blue"
             type="button"
             @click="applyFilters"
           >
             Показать
           </button>
           <button
-            class="button button--link"
+            class="button button-link"
             type="button"
             @click="resetFilters"
           >

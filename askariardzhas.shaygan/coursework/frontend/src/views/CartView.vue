@@ -200,7 +200,7 @@ onMounted(async () => {
     </div>
 
     <p v-if="loading" class="status-message">Загрузка…</p>
-    <p v-else-if="error" class="status-message status-message--error">
+    <p v-else-if="error" class="status-message status-message-error">
       {{ error }}
     </p>
 
@@ -230,7 +230,7 @@ onMounted(async () => {
           >
           <button
             v-if="selectedIds.length"
-            class="button button--link button--danger"
+            class="button button-link button-danger"
             type="button"
             @click="askDelete()"
           >
@@ -260,7 +260,7 @@ onMounted(async () => {
             formatPrice(item.quantity * item.product.priceKopecks)
           }}</strong>
           <button
-            class="button button--link button--danger"
+            class="button button-link button-danger"
             type="button"
             @click="askDelete(item.productId)"
           >
@@ -285,10 +285,10 @@ onMounted(async () => {
           Ознакомьтесь с новинками и хитами на главной<br />или найдите нужное в
           каталоге
         </p>
-        <RouterLink class="button button--blue" to="/catalog"
+        <RouterLink class="button button-blue" to="/catalog"
           >Перейти в каталог</RouterLink
         >
-        <RouterLink class="button button--link" to="/"
+        <RouterLink class="button button-link" to="/"
           >Главная страница</RouterLink
         >
       </div>
@@ -299,7 +299,7 @@ onMounted(async () => {
           <div class="checkout-card-fields">
             <label
               class="form-field"
-              :class="{'form-field--error': errors.phone}"
+              :class="{'form-field-error': errors.phone}"
               >Телефон<input
                 v-model="form.phone"
                 name="phone"
@@ -309,7 +309,7 @@ onMounted(async () => {
             >
             <label
               class="form-field"
-              :class="{'form-field--error': errors.email}"
+              :class="{'form-field-error': errors.email}"
               >E-mail<input
                 v-model="form.email"
                 name="email"
@@ -335,7 +335,7 @@ onMounted(async () => {
           <label
             v-if="form.deliveryType === 'delivery'"
             class="form-field checkout-card-address"
-            :class="{'form-field--error': errors.address}"
+            :class="{'form-field-error': errors.address}"
             >Адрес доставки<input
               v-model="form.address"
               name="address"
@@ -357,7 +357,7 @@ onMounted(async () => {
           >
           <button
             ref="checkoutButton"
-            class="button button--blue"
+            class="button button-blue"
             type="submit"
             :disabled="submitting || !selectedCartProducts.length"
           >
@@ -368,17 +368,17 @@ onMounted(async () => {
     </template>
 
     <BaseModal v-model="deleteModalOpen" title="Подтверждение удаления" narrow>
-      <div class="confirm-modal confirm-modal--delete">
+      <div class="confirm-modal confirm-modal-delete">
         <h2>{{ deleteConfirmationText }}</h2>
         <div class="confirm-modal-actions">
           <button
-            class="button button--link"
+            class="button button-link"
             type="button"
             @click="deleteModalOpen = false"
           >
             Отмена</button
           ><button
-            class="button button--blue"
+            class="button button-blue"
             type="button"
             @click="confirmDelete"
           >
@@ -402,7 +402,7 @@ onMounted(async () => {
         </p>
         <p v-else>Заказ можно забрать самовывозом в удобное для вас время.</p>
         <button
-          class="button button--blue"
+          class="button button-blue"
           type="button"
           @click="closeSuccessModal"
         >

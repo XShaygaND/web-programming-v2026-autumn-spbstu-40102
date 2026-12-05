@@ -51,7 +51,7 @@ const updateMax = (event) => {
         @input="updateMin"
       />
       <input
-        class="price-range-input price-range-input--max"
+        class="price-range-input price-range-input-max"
         type="range"
         :min="min"
         :max="max"

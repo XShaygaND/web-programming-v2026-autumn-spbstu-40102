@@ -77,7 +77,7 @@ onBeforeUnmount(() => document.removeEventListener('keydown', closeOnEscape));
       <section
         ref="modal"
         class="modal"
-        :class="{'modal--narrow': narrow}"
+        :class="{'modal-narrow': narrow}"
         role="dialog"
         aria-modal="true"
         :aria-label="title"

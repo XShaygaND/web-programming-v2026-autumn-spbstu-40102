@@ -47,7 +47,7 @@ const submit = async () => {
   <section class="login-page">
     <h1 class="login-page-title">Добро пожаловать!</h1>
     <form class="login-card" novalidate @submit.prevent="submit">
-      <label class="form-field" :class="{'form-field--error': errors.username}">
+      <label class="form-field" :class="{'form-field-error': errors.username}">
         Логин
         <input
           v-model="form.username"
@@ -57,7 +57,7 @@ const submit = async () => {
         />
         <small v-if="errors.username">{{ errors.username }}</small>
       </label>
-      <label class="form-field" :class="{'form-field--error': errors.password}">
+      <label class="form-field" :class="{'form-field-error': errors.password}">
         Пароль
         <input
           v-model="form.password"
@@ -69,7 +69,7 @@ const submit = async () => {
         <small v-if="errors.password">{{ errors.password }}</small>
       </label>
       <p v-if="serverError" class="form-error">{{ serverError }}</p>
-      <button class="button button--blue" type="submit" :disabled="submitting">
+      <button class="button button-blue" type="submit" :disabled="submitting">
         {{ submitting ? 'Входим…' : 'Войти' }}
       </button>
     </form>
